@@ -1,0 +1,6 @@
+composer.phar
+/vendor/
+
+# Credenciales de la base de datos: NO subir al repositorio público
+config/config.php
+template/
