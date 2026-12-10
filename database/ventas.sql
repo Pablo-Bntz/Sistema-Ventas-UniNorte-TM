@@ -1,22 +1,4 @@
--- =====================================================================
--- SISTEMA DE VENTAS - UNINORTE
--- Script de creación de la base de datos
--- ---------------------------------------------------------------------
--- LOCAL: ejecutar completo en phpMyAdmin (crea la base "ventas").
--- HOSTING (InfinityFree): la base ya se crea desde el panel; seleccione
--- su base (if0_XXXX_ventas) en phpMyAdmin e importe este archivo SIN las
--- dos líneas CREATE DATABASE / USE (o bórrelas antes de importar).
---
--- IMPORTANTE: este script NO inserta usuarios. El primer usuario se
--- registra desde el módulo de usuarios del sistema.
--- =====================================================================
 
-CREATE DATABASE IF NOT EXISTS ventas CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
-USE ventas;
-
--- ---------------------------------------------------------------------
--- Tabla de productos
--- ---------------------------------------------------------------------
 CREATE TABLE IF NOT EXISTS tm_producto (
   prod_id   INT(11)      NOT NULL AUTO_INCREMENT,
   prod_nom  VARCHAR(150) NOT NULL,
